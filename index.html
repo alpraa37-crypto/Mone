@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدونة الربح من الإنترنت - أنس وبراء لتطوير التكنولوجيا</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .logo h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .logo p {
+            color: #7f8c8d;
+            font-size: 1.1rem;
+        }
+        
+        nav {
+            background: #2c3e50;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            padding: 15px;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: #3498db;
+        }
+        
+        .hero {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .hero h2 {
+            color: #2c3e50;
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .content-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .section-title {
+            color: #2c3e50;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        
+        .methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 30px;
+        }
+        
+        .method {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            transition: transform 0.3s;
+        }
+        
+        .method:hover {
+            transform: translateY(-5px);
+        }
+        
+        .method h3 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+        
+        .method p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        .steps {
+            background: #e8f4fc;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+        
+        .steps h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .steps ol {
+            padding-right: 20px;
+        }
+        
+        .steps li {
+            margin-bottom: 8px;
+        }
+        
+        .contact-info {
+            background: #2c3e50;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        footer {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            margin-top: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .copyright {
+            color: #7f8c8d;
+            margin-top: 10px;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul li {
+                margin: 10px 0;
+            }
+            
+            .hero h2 {
+                font-size: 1.8rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <h1>مدونة الربح من الإنترنت</h1>
+                <p>دليلك الشامل لتحقيق الدخل عبر الإنترنت</p>
+            </div>
+            
+            <nav>
+                <ul>
+                    <li><a href="#home">الرئيسية</a></li>
+                    <li><a href="#methods">طرق الربح</a></li>
+                    <li><a href="#about">من نحن</a></li>
+                    <li><a href="#contact">اتصل بنا</a></li>
+                    <li><a href="#policy">سياسة الخصوصية</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <section class="hero" id="home">
+            <h2>اكتشف أفضل طرق الربح من الإنترنت</h2>
+            <p>تعلم كيفية تحقيق دسل مستمر من خلال استراتيجيات مجربة ومضمونة في عالم الربح من الإنترنت</p>
+        </section>
+        
+        <section class="content-section" id="methods">
+            <h2 class="section-title">ثلاث طرق رئيسية لربح المال من المدونة</h2>
+            
+            <div class="methods">
+                <div class="method">
+                    <h3>١. الإعلانات (مثل جوجل أدسنس)</h3>
+                    <p>أكثر طرق الربح شيوعاً للمدونات، حيث تعرض إعلانات على مدونتك وتحصل على أموال عند النقر أو المشاهدة.</p>
+                    
+                    <div class="steps">
+                        <h4>خطوات البدء:</h4>
+                        <ol>
+                            <li>أنشئ محتوى عالي الجودة وجذاب</li>
+                            <li>تقدم بطلب للحصول على حساب أدسنس</li>
+                            <li>ضع أكواد الإعلانات في موقعك</li>
+                            <li>حسن أماكن الإعلانات لزيادة الأرباح</li>
+                            <li>استمر في إنتاج محتوى جديد لجذب المزيد من الزوار</li>
+                        </ol>
+                    </div>
+                    
+                    <p><strong>مميزاتها:</strong> دخل سلبي، سهلة التطبيق، مناسبة للمبتدئين</p>
+                </div>
+                
+                <div class="method">
+                    <h3>٢. التسويق بالعمولة</h3>
+                    <p>تقوم بالتسويق لمنتجات الآخرين وتحصل على عمولة عند كل عملية بيع تتم من خلال رابطك.</p>
+                    
+                    <div class="steps">
+                        <h4>خطوات البدء:</h4>
+                        <ol>
+                            <li>اختر منتجات مناسبة لجمهورك</li>
+                            <li>انضم لبرامج التسويق بالعمولة</li>
+                            <li>أنشئ محتوى يروج للمنتجات بشكل طبيعي</li>
+                            <li>ضع روابط العمولة في المحتوى</li>
+                            <li>تابع وتحليل النتائج لتحسين الأداء</li>
+                        </ol>
+                    </div>
+                    
+                    <p><strong>مميزاتها:</strong> أرباح غير محدودة، لا حاجة لمنتجات خاصة بك</p>
+                </div>
+                
+                <div class="method">
+                    <h3>٣. بيع المنتجات الرقمية</h3>
+                    <p>إنشاء وبيع منتجات رقمية مثل الكتب الإلكترونية، الدورات التدريبية، القوالب، وغيرها.</p>
+                    
+                    <div class="steps">
+                        <h4>خطوات البدء:</h4>
+                        <ol>
+                            <li>حدد احتياجات جمهورك</li>
+                            <li>أنشئ منتج رقمي يلبي هذه الاحتياجات</li>
+                            <li>أنشئ صفحة مبيعات جذابة</li>
+                            <li>استخدم استراتيجيات تسويق فعالة</li>
+                            <li>وفر دعم عملاء متميز</li>
+                        </ol>
+                    </div>
+                    
+                    <p><strong>مميزاتها:</strong> أرباح عالية، تحكم كامل، بناء علامة تجارية</p>
+                </div>
+            </div>
+        </section>
+        
+        <section class="content-section" id="about">
+            <h2 class="section-title">من نحن</h2>
+            <p>شركة <strong>أنس وبراء لتطوير التكنولوجيا</strong> هي شركة رائدة في مجال تطوير الحلول التقنية والبرمجية. نحن متخصصون في:</p>
+            <ul style="padding-right: 20px; margin: 15px 0;">
+                <li>تطوير مواقع الإنترنت وتطبيقات الجوال</li>
+                <li>تصميم حلول التجارة الإلكترونية</li>
+                <li>تطوير أنظمة إدارة المحتوى</li>
+                <li>تقديم استشارات تقنية متخصصة</li>
+                <li>تدريب وتأهيل الكوادر التقنية</li>
+            </ul>
+            <p>نحن نؤمن بأن التكنولوجيا يجب أن تكون في متناول الجميع، ونسعى لجعل الحلول التقنية المتطورة متاحة للجميع بأسعار معقولة.</p>
+        </section>
+        
+        <section class="content-section" id="contact">
+            <h2 class="section-title">تواصل معنا</h2>
+            <p>نحن هنا لمساعدتك في رحلتك نحو النجاح الرقمي. لا تتردد في التواصل معنا:</p>
+            
+            <div class="contact-info">
+                <h3>معلومات التواصل:</h3>
+                <p><strong>واتساب:</strong> <a href="https://wa.me/201055891020">+201055891020</a></p>
+                <p><strong>البريد الإلكتروني:</strong> <a href="mailto:alpraaweed@gmail.com">alpraaweed@gmail.com</a></p>
+                <p>نحن متاحون للرد على استفساراتكم من الساعة 9 صباحاً حتى 5 مساءً بتوقيت مصر.</p>
+            </div>
+        </section>
+        
+        <section class="content-section" id="policy">
+            <h2 class="section-title">سياسة الخصوصية وشروط الاستخدام</h2>
+            
+            <h3>سياسة الخصوصية</h3>
+            <p>نحن في شركة أنس وبراء لتطوير التكنولوجيا نحترم خصوصيتك ونلتزم بحماية بياناتك الشخصية. توضح سياسة الخصوصية هذه كيفية جمع واستخدام ومشاركة معلوماتك الشخصية.</p>
+            
+            <h3>شروط الاستخدام</h3>
+            <p>باستخدامك لهذا الموقع، فإنك توافق على الالتزام بالشروط والأحكام الواردة هنا. يحق لنا تحديث هذه الشروط في أي وقت دون إشعار مسبق.</p>
+            
+            <h3>حقوق النشر والملكية الفكرية</h3>
+            <p>جميع المحتويات الموجودة على هذا الموقع محمية بحقوق الطبع والنشر ومملوكة لشركة أنس وبراء لتطوير التكنولوجيا. لا يسمح بإعادة إنتاج أو توزيع أي محتوى دون إذن كتابي مسبق منا.</p>
+        </section>
+        
+        <footer>
+            <p>تم صنع الموقع من قبل <strong>شركة أنس وبراء لتطوير التكنولوجيا</strong></p>
+            <p class="copyright">جميع الحقوق محفوظة © 2025</p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Simple animation for method cards on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+        
+        // Observe method cards
+        document.querySelectorAll('.method').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
